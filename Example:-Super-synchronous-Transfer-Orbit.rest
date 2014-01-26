@@ -1,0 +1,37 @@
+For purposes of discussion, a super-synchronous transfer orbit (STO) is one of a sequence of orbits leading to geostationary orbit (GEO).  The general sequence involves:
+
+* low Earth orbit (LEO)
+* intermediate transfer orbit (ITO)
+* super-synchronous orbit (STO)
+* geostationary orbit (GEO)
+
+To execute, ensure that ``PYTHONPATH`` includes ``lib``.
+
+The command below specify an initial LEO of 295.0 km above sea level (SL), apogee of ITO and STO at 90000.0 km above SL, and an initial LEO inclination from the equator of 22.5 degrees.  Command::
+
+    $ ./cmds/sto.py 295.0 90000.0 22.5
+
+Output::
+
+    LEO period   5425 sec =   1h 30m 25.0s
+    ITO period 116398 sec =  32h 19m 58.0s
+    STO period 181442 sec =  50h 24m 2.3s
+    GEO period  86163 sec =  23h 56m 3.6s
+    LEO smj  6673 km ecc 0.000 [rxp r(asl)]  6673 x  6673 km (295 x 295 km)
+    ITO smj 51525 km ecc 0.870 [rxp r(asl)] 96378 x  6673 km (90000 x 295 km)
+    STO smj 69271 km ecc 0.391 [rxp r(asl)] 96378 x 42164 km (90000 x 35785 km)
+    GEO smj 42164 km ecc 0.000 [rxp r(asl)] 42164 x 42164 km (35785 x 35785 km)
+    LEO velo at   6673 km =  7.72868 km/sec
+    ITO velo at   6673 km = 10.57019 km/sec
+    ITO velo at  96378 km =  0.73187 km/sec
+    STO velo at  96378 km =  1.58663 km/sec
+    STO velo at  42164 km = 10.66352 km/sec
+    GEO velo at  42164 km =  3.07467 km/sec
+    LEO->ITO dv at   6673 km =  2.84151 km/sec
+    ITO->STO dv at  96378 km =  0.95257 km/sec
+    STO->GEO dv at  42164 km =  7.58885 km/sec
+
+Examples of related spacecraft launches include:
+
+* SES-8 on 2013-Dec-03.
+* Thaicom 6 on 2014-Jan-05.
