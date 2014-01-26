@@ -52,13 +52,13 @@ Additional notes
 ----------------
 
 * The terminology of super-synchronous and intermediate transfer orbits is drawn from Walters et al [1995], in describing the Orion F1 mission of 1994.  They use the abbreviations SSTO and ITO for the two orbits; STO is used here to avoid confusion with concept of *single stage to orbit*.
+
 * It is possible to slightly reduce the deltaV to get from STO apogee to GEO by distributing some of the plane change to ITO->GEO.  If the STO->ITO and ITO->GEO maneuvers are performed by the satellite, which is already separated from the launch vehicle upper stage, then this can be significant in terms of propellant left for station-keeping during the rest of the mission.  This is discussed briefly by Wertz in Sec. 9.6.2 *Plane Change and Phase Shifts* of Wertz et al [2011].
 
 References
 ----------
 
-* Walters et al [1995].
-  I. M. Walters, J. F. Baker, I. M. Shurmer. 1995. `Orion - a supersynchronous transfer orbit mission.`__ Conference paper.
+* Walters et al [1995].  I. M. Walters, J. F. Baker, I. M. Shurmer. 1995. `Orion - a supersynchronous transfer orbit mission.`__ Conference paper.
 __ http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19950021383_1995121383.pdf
-* Wertz et al [2011].
-  James R. Wertz, David F. Everett, Jeffery J. Puschell (eds).  2011.  *Space Mission Engineering: The New SMAD*.  Microcosm Press, Hawthorne, CA.
+
+* Wertz et al [2011].  James R. Wertz, David F. Everett, Jeffery J. Puschell (eds).  2011.  *Space Mission Engineering: The New SMAD*.  Microcosm Press, Hawthorne, CA.
