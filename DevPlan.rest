@@ -1,6 +1,9 @@
-===========================
-Development Plan for SamsPy
-===========================
+===============================
+old Development Plan for SamsPy
+===============================
+
+Note: this page represents the plan as of June 2017.
+A new plan is being drafted as of May 2021.
 
 The primary working code of SamsPy is on branch *master*.
 It is currently has a single tag, *v0.0.1*.
